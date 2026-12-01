@@ -713,6 +713,54 @@ input::placeholder{color:#b6ad9c}
 .hj-cell.is-on span{color:#d9c9a4}
 .hj-empty{margin:20px 6px; grid-column:1/-1; text-align:center; font-size:12px; color:var(--muted); line-height:1.7}
 
+
+/* ── 해설(가이드) ─────────────────────────── */
+.guide{margin:34px 0 10px; padding-top:22px; border-top:1px solid var(--line)}
+.guide > h2{
+  margin:0 0 10px; font-family:var(--font-serif); font-size:19px; font-weight:900;
+  letter-spacing:-.02em; line-height:1.4;
+}
+.guide > h2::after{
+  content:""; display:block; width:38px; height:2px; margin-top:9px;
+  background:linear-gradient(90deg,var(--gold-2),transparent);
+}
+.guide .g-lead{font-size:13.2px; color:var(--ink-3); line-height:1.75; margin:10px 0 4px}
+.guide h3{
+  margin:22px 0 7px; font-family:var(--font-serif); font-size:14.5px; font-weight:700;
+  color:var(--ink); padding-left:10px; border-left:2px solid var(--gold-2); line-height:1.45;
+}
+.guide p{font-size:13px; color:var(--ink-3); line-height:1.78; margin:8px 0}
+.guide ul,.guide ol{font-size:13px; color:var(--ink-3); line-height:1.78; padding-left:18px; margin:8px 0}
+.guide li{margin:4px 0}
+.guide b,.guide strong{color:var(--ink)}
+.guide .g-table{
+  width:100%; border-collapse:collapse; font-size:12px; margin:10px 0 4px;
+  background:rgba(255,253,247,.6); border:1px solid var(--line); border-radius:10px; overflow:hidden;
+}
+.guide .g-table th,.guide .g-table td{padding:7px 8px; border-bottom:1px solid var(--line); text-align:left}
+.guide .g-table th{background:var(--gold-soft); color:var(--ink-2); font-weight:700; font-size:11.5px}
+.guide .g-table tr:last-child td{border-bottom:0}
+.guide details.g-faq{
+  margin:7px 0; padding:11px 13px; border:1px solid var(--line); border-radius:12px;
+  background:rgba(255,253,247,.66);
+}
+.guide details.g-faq summary{
+  cursor:pointer; list-style:none; font-size:12.8px; font-weight:700; color:var(--ink);
+  display:flex; justify-content:space-between; gap:10px; align-items:flex-start;
+}
+.guide details.g-faq summary::-webkit-details-marker{display:none}
+.guide details.g-faq summary::after{content:"+"; color:var(--gold); font-size:16px; line-height:1; flex:0 0 auto}
+.guide details.g-faq[open] summary::after{content:"−"}
+.guide details.g-faq p{margin:8px 0 1px; font-size:12.5px; color:var(--ink-3)}
+.guide .g-note{
+  margin:16px 0 0; padding:11px 13px; border-radius:12px; font-size:11.8px;
+  color:var(--ink-3); background:var(--gold-soft); border:1px dashed var(--line-2); line-height:1.7;
+}
+@media (min-width:620px){
+  .guide > h2{font-size:22px}
+  .guide p,.guide ul,.guide ol{font-size:13.8px}
+}
+
 @media (max-width:380px){
   h1{font-size:26px}
   .rel-grid{grid-template-columns:1fr}

@@ -15,6 +15,30 @@
   <meta property="og:url" content="https://handobin9782-lang.github.io/tools/">
   <link rel="stylesheet" href="assets/style.css?v=7">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1020'/%3E%3Ctext x='50' y='72' font-size='56' text-anchor='middle' fill='%2338d399'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Global Mini Tools",
+      "url": "https://handobin9782-lang.github.io/tools/",
+      "inLanguage": "en",
+      "description": "Four browser-only tools — image compressor and converter, compound and dividend calculator, word and character counter, PDF merger — published in English, Japanese, Spanish, German and Korean."
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        { "@type": "Question", "name": "Are these tools really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. There is no account, no paid tier, no upload quota and no trial. Pages carry ads to cover hosting, and the tools work with an ad blocker on." } },
+        { "@type": "Question", "name": "Where are my files processed?", "acceptedAnswer": { "@type": "Answer", "text": "In your browser tab. Images are decoded and re-encoded with the Canvas API, PDFs are merged with pdf-lib, and text never leaves the textarea. No file is uploaded and there is no server to upload to." } },
+        { "@type": "Question", "name": "Do the five language editions behave the same?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. English, Japanese, Spanish, German and Korean editions share the same four tools and the same client-side code; only the interface text and explanatory guides differ." } },
+        { "@type": "Question", "name": "Can I use them offline?", "acceptedAnswer": { "@type": "Answer", "text": "Once a page has loaded, the tool keeps working without a connection, because the computation never calls the network. Reloading the page does need a connection." } }
+      ]
+    }
+  ]
+}
+  </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9910389156575302" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -57,8 +81,42 @@
 </a>
   </div>
   <p class="lead" style="margin-top:26px">Each language edition has the same four tools: an image compressor and converter, a compound &amp; dividend calculator, a word and character counter, and a PDF merger. All of them work without an account and without sending your files anywhere.</p>
+
+  <h2>What each tool is for</h2>
+  <div class="card">
+    <h3>Image Compressor &amp; Converter</h3>
+    <p>Drop in one photo or thirty, choose JPG, WebP or PNG, and see the before-and-after size for each file before you save. This is the tool for the two situations that come up constantly: a form or application that refuses a photo above a few hundred kilobytes, and a website or email that loads slowly because the images are still full-resolution camera files. A 4 MB phone photo usually lands between 200 and 400 KB as JPG at 80% quality, and the difference on a phone screen is hard to see. WebP typically goes 25–35% smaller than JPG at the same visual quality, while PNG is the right choice only for screenshots, logos and images that need transparency.</p>
+
+    <h3>Compound &amp; Dividend Calculator</h3>
+    <p>Enter a starting balance, a monthly contribution, an annual return and a number of years, and read the year-by-year table: how much you paid in, how much the market added, and where the balance ends up. Switch dividend reinvestment on to see the same money with distributions compounding instead of being spent. It is a planning tool, not a forecast — the return rate you type is an assumption held constant for the whole period, which no real market does.</p>
+
+    <h3>Word &amp; Character Counter</h3>
+    <p>Counts characters with and without spaces, words, sentences, paragraphs, UTF-8 bytes, reading time and speaking time as you type, plus the most frequent words. Useful when an application form has a hard character limit, when a translation has to fit a fixed field, or when you need to know whether a paragraph fits in a 60-second video script. Byte counts matter for SMS, database columns and Korean or Japanese text, where one character can take three bytes.</p>
+
+    <h3>Merge PDF</h3>
+    <p>Select several PDFs, drag them into the order you want, and save a single file. The merge does not re-render pages, so text stays selectable and searchable, and bookmarks from the source files are preserved where the library supports it. Because the files never leave the browser, it is safe for contracts, medical records and payslips that you would not upload to a random converter site.</p>
+  </div>
+
+  <h2>Why these tools run in your browser</h2>
+  <p>Most “free online converters” upload your file to a server, convert it there and send the result back. That means your photo, contract or ID scan sits on someone else's disk, and you have to trust their retention policy. These tools do the opposite: the conversion program is downloaded to your device and the work happens there. The upload step simply does not exist.</p>
+  <p>Images go through the Canvas API, PDFs through the open-source pdf-lib library, and text through plain JavaScript. Nothing is sent over the network, which is why the tools keep working with the connection off, and why they respond instantly — there is no queue and no round trip.</p>
+
+  <h2>How the five editions fit together</h2>
+  <p>English, Japanese, Spanish, German and Korean editions are separate pages with the same functionality, sharing one code base. Each tool page declares its language alternatives, so a search engine can show the right edition to the right reader, and the language buttons in the header switch between them without losing your place. Guides, examples and FAQ answers are written in each language rather than machine-translated line by line.</p>
+
+  <h2>Privacy in one paragraph</h2>
+  <p>No account, no email, no upload. Files are read into memory, processed and discarded when you close or reload the tab; nothing is written to a server. Re-encoding an image with Canvas also removes EXIF metadata, including GPS coordinates, which is usually what you want before posting a photo publicly. The pages carry Google AdSense ads, and Google may use cookies for advertising; that is separate from the tools, which never see your files. Full details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <details class="faq"><summary>Are these tools really free?</summary><p>Yes. There is no account, no paid tier, no upload quota and no trial period. The pages carry ads to cover hosting costs, and the tools work with an ad blocker enabled.</p></details>
+  <details class="faq"><summary>Where are my files processed?</summary><p>In your browser tab. Images are decoded and re-encoded with the Canvas API, PDFs are merged with pdf-lib, and text never leaves the textarea. No file is uploaded and there is no server to upload to.</p></details>
+  <details class="faq"><summary>Do the five language editions behave the same?</summary><p>Yes. All five editions share the same four tools and the same client-side code. Only the interface text, the guides and the FAQ answers differ by language.</p></details>
+  <details class="faq"><summary>Can I use the tools offline?</summary><p>Once a page has loaded, the tool keeps working without a connection because the computation never calls the network. Reloading the page itself needs a connection.</p></details>
+  <details class="faq"><summary>Is there a file size limit?</summary><p>There is no fixed limit. The practical ceiling is your device's memory: a 20–30 MB photo is fine on a recent phone or laptop, while merging a hundred large PDFs may run out of memory on an old phone.</p></details>
+  <details class="faq"><summary>Is the compound calculator investment advice?</summary><p>No. It is arithmetic on the numbers you type. Real returns vary year to year, and taxes, fees and inflation are not included unless you build them into the return rate yourself.</p></details>
+  <details class="faq"><summary>Why are the smarter calculators in Korean only?</summary><p>The Korean site has nine calculators built on Korean rules — four major insurance rates, subscription savings scores, real-estate commission caps, parental leave pay. Those numbers change every year and would be wrong for readers in other countries, so the international editions keep to tools that work the same everywhere.</p></details>
   <p class="muted"><a href="privacy.html">Privacy policy</a></p>
 </main>
-<footer><div class="wrap"><p>© 2026 Global Mini Tools · handobin9782-lang.github.io</p></div></footer>
+<footer><div class="wrap"><p>© 2026 Global Mini Tools · handobin9782-lang.github.io · Last updated 2026-12-01</p></div></footer>
 </body>
 </html>
